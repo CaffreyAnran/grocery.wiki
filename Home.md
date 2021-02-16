@@ -19,6 +19,6 @@ Welcome to the grocery wiki!
 | ID | Requirement | Priority | Comment |
 | --- | ---        |  ---     | ---     |
 |1|Reliable Payment Channel | High | None |
-|2|Execlent and friendly UI Design | High | None |
-|3|Good adaptation of each platform and system | High | None |
+|2|Execlent and friendly UI Design | Mid | None |
+|3|Good adaptation of each platform and system | Low | None |
 |4|Restraind advertising management | Low | None |
