@@ -8,3 +8,12 @@ Welcome to the grocery wiki!
 |2|Checkout when done | High | None |
 |3|Reddem coupons | Low | |
 |4|A user should be able to complain to a manager|Med||
+
+# Non-Functional Requirements
+
+| ID | Requirement | Priority | Comment |
+| --- | ---        |  ---     | ---     |
+|1|Shop for groceries | High | None |
+|2|Checkout when done | High | None |
+|3|Reddem coupons | Low | |
+|4|A user should be able to complain to a manager|Med||
