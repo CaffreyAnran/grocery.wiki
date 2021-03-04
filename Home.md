@@ -22,3 +22,5 @@ Welcome to the grocery wiki!
 |2|Execlent and friendly UI Design | Mid | None |
 |3|Good adaptation of each platform and system | Low | None |
 |4|Restraind advertising management | Low | None |
+
+![Use Case Diagram](https://raw.githubusercontent.com/CaffreyAnran/grocery/main/pics/Use-Case-1.png)
